@@ -57,7 +57,9 @@ The sequence is organized by version. Each original export has its own detailed 
 
 ## Observed results
 
-V15 retains a model with **five correction lookups** and saved selected validation log loss of 0.588600. The level-selection score is a development result, not an independent scored test. Individual saved test probabilities and memory values are calculation traces, not classification accuracy.
+V15 retains **five correction lookups** and records a validation log loss of 0.588600 on the split used to select levels.
+
+In V08 through V15, `preds[:10]` shows probabilities for training rows. The first value in V15 is 0.377454, rounded to six decimal places. The submission preview shows binary `Survived` labels for the test rows after applying a 0.5 threshold.
 
 ## Getting started
 
@@ -131,6 +133,10 @@ The current fifteen-version educational roadmap concludes at V15 with validation
 
 - [CodAdapt library](https://github.com/lucalullo/codadapt)
 - [CodAdapt on PyPI](https://pypi.org/project/codadapt/)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party datasets, models and dependencies remain subject to their own terms.
 
 ## Author
 
